@@ -1,0 +1,20 @@
+[project]
+name = "claude-with-aws-bedrock"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Milan", email = "heyymilann@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.45.6",
+    "ipykernel>=7.4.0",
+]
+
+[project.scripts]
+claude-with-aws-bedrock = "claude_with_aws_bedrock:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
