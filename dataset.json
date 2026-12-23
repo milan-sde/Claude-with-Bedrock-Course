@@ -1,11 +1,14 @@
 [
   {
-    "task": "Write a Python function that takes an S3 event notification JSON (as a string or dict) and returns a tuple containing the bucket name and object key for the first record."
+    "task": "Write a Python function that parses an S3 event notification JSON and returns a list of bucket names involved.",
+    "format": "python"
   },
   {
-    "task": "Create a single JSON IAM policy that grants read\u2011only permissions (s3:GetObject, s3:ListBucket) to a specific S3 bucket and all its objects."
+    "task": "Create a JSON policy document that grants read-only access to a specific DynamoDB table for a given IAM role.",
+    "format": "json"
   },
   {
-    "task": "Provide a regular expression that validates an AWS ARN for an IAM role, matching the pattern arn:aws:iam::[0-9]{12}:role/[A-Za-z0-9+=,.@\\-_/]+."
+    "task": "Write a regular expression that validates an AWS ARN for an IAM role, ensuring correct partition, service, account ID, and role name structure.",
+    "format": "regex"
   }
 ]
