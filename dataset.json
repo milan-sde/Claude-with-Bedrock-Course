@@ -1,11 +1,11 @@
 [
   {
-    "task": "Write a Python function that takes an S3 bucket name and a regex pattern, then returns a list of object keys in the bucket that match the pattern."
+    "task": "Write a Python function that takes an S3 event notification JSON (as a string or dict) and returns a tuple containing the bucket name and object key for the first record."
   },
   {
-    "task": "Create a JSON IAM policy that grants read\u2011only access to all objects in a specific S3 bucket while explicitly denying any DeleteObject actions."
+    "task": "Create a single JSON IAM policy that grants read\u2011only permissions (s3:GetObject, s3:ListBucket) to a specific S3 bucket and all its objects."
   },
   {
-    "task": "Write a regular expression that extracts the region and account ID from an AWS ARN (e.g., arn:aws:lambda:us-east-1:123456789012:function:my-func)."
+    "task": "Provide a regular expression that validates an AWS ARN for an IAM role, matching the pattern arn:aws:iam::[0-9]{12}:role/[A-Za-z0-9+=,.@\\-_/]+."
   }
 ]
